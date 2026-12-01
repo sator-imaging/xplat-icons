@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6.1.0
+        with:
+          persist-credentials: false
       - uses: oven-sh/setup-bun@v2.2.0
       - uses: actions/setup-node@v6.5.0
         with:
